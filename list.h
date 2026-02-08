@@ -6,8 +6,6 @@
 
 #define RESET   "\033[0m"
 #define MERAH   "\033[1;31m"  // Untuk Hapus/Error
-#define HIJAU   "\033[1;32m"  // Untuk Tambah/Sukses
-#define KUNING  "\033[1;33m"  // Untuk Proses Berjalan
 #define BIRU    "\033[1;36m"  // Untuk Informasi/Header
 
 #define MAX_SIZE 100  // Kapasitas maksimum untuk static array
